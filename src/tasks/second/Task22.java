@@ -1,13 +1,13 @@
-package tasks;
+package tasks.second;
 
-import utils.MathUtils;
+import utils.Factorial;
 
-public class Task12 {
+public class Task22 {
   public double task(final double x, final int n) {
     double result = 1 + x;
 
     for (int cur = 2; cur <= n; cur++) {
-      result += (Math.pow(x, cur) / MathUtils.factorial(cur));
+      result += (Math.pow(x, cur) / Factorial.INSTANCE.compute(cur).longValue());
     }
 
     return result;

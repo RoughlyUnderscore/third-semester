@@ -1,6 +1,6 @@
-package tasks;
+package tasks.second;
 
-public class Task14 {
+public class Task24 {
   public void task(final double a, final double b) {
     double min = Math.min(a, b);
     double max = Math.max(a, b);

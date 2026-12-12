@@ -1,6 +1,6 @@
-package tasks;
+package tasks.second;
 
-public class Task13 {
+public class Task23 {
   public void task(final double epsilon) {
     double cur = epsilon;
     double sk = 0;

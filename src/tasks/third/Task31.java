@@ -1,6 +1,6 @@
-package tasks;
+package tasks.third;
 
-public class Task21 {
+public class Task31 {
   public void task(final int[] array) {
     for (int i = 0; i < array.length; i += 2) {
       IO.println(array[i]);

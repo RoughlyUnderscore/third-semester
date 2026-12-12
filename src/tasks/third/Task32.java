@@ -1,6 +1,6 @@
-package tasks;
+package tasks.third;
 
-public class Task22 {
+public class Task32 {
   public int task(final int[] sortedArray) {
     if (sortedArray.length == 0) return 0;
 

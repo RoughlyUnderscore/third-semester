@@ -1,6 +1,6 @@
-package tasks;
+package tasks.third;
 
-public class Task24 {
+public class Task34 {
   public int[][] task(int m, int n) {
     int[][] result = new int[m][n];
     for (int i = 0; i < m; i++) {
