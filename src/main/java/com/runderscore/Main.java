@@ -1,9 +1,11 @@
 package com.runderscore;
 
-import com.runderscore.tasks.sixth.Task6;
+import com.runderscore.algorithms.fourth.third.Algorithm43;
+
+import java.util.Scanner;
 
 public class Main {
   public static void main(final String... args) {
-    new Task6().task();
+    new Algorithm43(new Scanner(System.in)).run();
   }
 }

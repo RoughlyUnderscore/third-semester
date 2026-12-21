@@ -51,11 +51,11 @@ public class Messages {
     });
   }
 
-  public String get(String key) {
+  public String get(final String key) {
     return this.selected.get(key);
   }
 
-  public String get(String key, Object... args) {
+  public String get(final String key, final Object... args) {
     final String raw = this.selected.get(key);
     if (raw == null) {
       return raw;

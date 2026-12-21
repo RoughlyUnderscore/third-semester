@@ -1,4 +1,4 @@
-package com.runderscore.algorithms;
+package com.runderscore.algorithms.first;
 
 import java.util.ArrayList;
 import java.util.Arrays;
