@@ -1,4 +1,4 @@
-package com.runderscore.algorithms.first;
+package com.runderscore.algorithms.second;
 
 import java.util.Arrays;
 
@@ -12,7 +12,7 @@ import java.util.Arrays;
  *     Вход: [18, 65, 4, 65, 32]; ожидаемый результат: [4, 18, 32, 65, 65].
  *     Вход: [0, 120, 7, 7]; ожидаемый результат: [0, 7, 7, 120].
  */
-public class Algorithm11 {
+public class Algorithm21 {
   /**
    * Counting Sort
    * Time: O(n + k); n - размер массива, k - длина диапазона возраста

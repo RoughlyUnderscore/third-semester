@@ -1,4 +1,4 @@
-package com.runderscore.algorithms.first;
+package com.runderscore.algorithms.second;
 
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -15,7 +15,7 @@ import java.util.List;
  *     Вход: [0.15, 0.75, 0.40, 0.05]; ожидаемый результат: [0.05, 0.15, 0.40, 0.75].
  *     Вход: [0.60, 0.01, 0.61]; ожидаемый результат: [0.01, 0.60, 0.61].
  */
-public class Algorithm12 {
+public class Algorithm22 {
   /**
    * Bucket Sort
    * Time: O(n logn) - если все значения попадают в один бакет; ожидается O(n)

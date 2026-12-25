@@ -1,4 +1,4 @@
-package com.runderscore.algorithms.first;
+package com.runderscore.algorithms.second;
 
 import java.util.Arrays;
 
@@ -12,7 +12,7 @@ import java.util.Arrays;
  *     Вход: [329, 457, 657, 839]; ожидаемый результат: [329, 457, 657, 839].
  *     Вход: [21, 4, 105, 33]; ожидаемый результат: [4, 21, 33, 105].
  */
-public class Algorithm13 {
+public class Algorithm23 {
   /**
    * Radix (LSD) sort
    * Time: O(n * (k+j)); n - макс. количество цифр, k - длина массива, j = 10 (десятеричная система)

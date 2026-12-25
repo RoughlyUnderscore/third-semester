@@ -1,11 +1,9 @@
 package com.runderscore;
 
-import com.runderscore.algorithms.fourth.third.Algorithm43;
-
-import java.util.Scanner;
+import com.runderscore.algorithms.first.Benchmarking;
 
 public class Main {
   public static void main(final String... args) {
-    new Algorithm43(new Scanner(System.in)).run();
+    new Benchmarking().benchmark();
   }
 }

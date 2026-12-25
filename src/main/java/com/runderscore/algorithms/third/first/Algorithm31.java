@@ -41,8 +41,8 @@ public class Algorithm31 {
     }
 
     for (int i = 0; i < m; i++) {
-      int u = sc.nextInt();
-      int v = sc.nextInt();
+      final int u = sc.nextInt();
+      final int v = sc.nextInt();
       this.graph.get(u).add(v);
     }
   }
